@@ -6,3 +6,5 @@ Petunjuk View :
 Klik "izin File" untuk menuju halaman 2
 
 klik "X" pada Atas-Kanan untuk kembali ke halaman 1
+
+Klik "Always Voice : OFF" untuk merubahnya ke "Always Voice : ON"
